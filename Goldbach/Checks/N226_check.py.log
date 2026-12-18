@@ -1,0 +1,3 @@
+N226 exact finite checks: {'root_counts': 4371, 'forced_zeros': 10986, 'unit_removal': 7910, 'factor_and_determinant': 16079, 'signed_sieve': 1457}
+Two rational exponent checks passed.
+No finite check verifies the analytic sieve fundamental lemma, GRH, or signed cancellation.

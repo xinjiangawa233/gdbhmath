@@ -1,0 +1,13 @@
+N89 kernel loaded: G=256 Q=64 H=256 P=64 F=4096 SBINS=64 SSUB=8
+CELL m=1 j=11 n=10 upper=0.028958567339 hex=0x1.da7508ea223fep-6 (M_hi=2.001124e-02 B_hi=3.290976e-02 tail_bin=3.429e-04)
+CELL m=1 j=13 n=12 upper=0.019897947281 hex=0x1.46020a351a901p-6 (M_hi=6.654558e-03 B_hi=4.175916e-02 tail_bin=5.084e-04)
+CELL m=1 j=15 n=14 upper=0.008748512784 hex=0x1.1eabd8259ba3fp-7 (M_hi=1.377742e-03 B_hi=3.417086e-02 tail_bin=5.013e-04)
+CELL m=1 j=17 n=16 upper=0.002669860056 hex=0x1.5df1a33f32035p-9 (M_hi=1.921067e-04 B_hi=1.925529e-02 tail_bin=3.505e-04)
+CELL m=1 j=19 n=18 upper=0.000613500502 hex=0x1.41a6a4bdab697p-11 (M_hi=1.907638e-05 B_hi=7.837636e-03 tail_bin=1.844e-04)
+SUM m=1 upper=0.060888387961 hex=0x1.f2cc345fef1f1p-5
+CELL m=2 j=11 n=9 upper=0.027637874098 hex=0x1.c4d1a558739ebp-6 (M_hi=2.824525e-02 B_hi=2.414263e-02 tail_origin=1.480e-01)
+CELL m=2 j=13 n=11 upper=0.024295831707 hex=0x1.8e101aa725bbcp-6 (M_hi=1.238223e-02 B_hi=3.944083e-02 tail_origin=2.796e-01)
+CELL m=2 j=15 n=13 upper=0.013015708893 hex=0x1.aa7fae03ab8dbp-7 (M_hi=3.207607e-03 B_hi=3.980110e-02 tail_origin=3.344e-01)
+CELL m=2 j=17 n=15 upper=0.004676430584 hex=0x1.32797c6bb90d7p-8 (M_hi=5.401730e-04 B_hi=2.684073e-02 tail_origin=2.766e-01)
+CELL m=2 j=19 n=17 upper=0.001228815177 hex=0x1.422063fe7a909p-10 (M_hi=6.314844e-05 B_hi=1.278839e-02 tail_origin=1.673e-01)
+SUM m=2 upper=0.070854660459 hex=0x1.22387f171143ap-4

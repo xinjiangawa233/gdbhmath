@@ -131,3 +131,28 @@
 
 
 [CAD 原稿选编与公式定位 · 第 291–296 轮](CAD/source/README.md)
+
+## 回测与补充证明
+
+[依赖与复核范围](DEPENDENCIES.md) · [P1 逐格复算](P1/ledger/README.md)
+
+### 联合标记补篇
+
+- [N220 — Canonical-marginal switches and a real double-mark bound](Marks/N220_canonical_switch_and_actual_double_mark.md) · [程序](Checks/N220_check.py) · [输出](Checks/N220_check.py.log)
+- [N223 — Exact target-modulus multiplicative spectrum of the super-half separator](Marks/N223_target_modulus_character_reduction.md) · [程序](Checks/N223_check.py) · [输出](Checks/N223_check.py.log)
+- [N224 — Local additive projection at sixth-power targets, and a real-mark spectral proxy](Marks/N224_local_additive_projection_and_phase_proxy.md) · [程序](Checks/N224_check.py) · [输出](Checks/N224_check.py.log)
+- [N225 — Pooled primitive quadratic rough Möbius reduction for the super-half separator](Marks/N225_pooled_quadratic_rough_mobius.md) · [程序](Checks/N225_check.py) · [输出](Checks/N225_check.py.log)
+- [N226 — Removing moving rough masks in the primitive quadratic Gram](Marks/N226_signed_sieve_quadratic_affine_transfer.md) · [程序](Checks/N226_check.py) · [输出](Checks/N226_check.py.log)
+
+### AMR 历史回测
+
+- [AMR-P06 — N155–N228 代表性路线回测](Backtests/AMR_P06_N155_N228_selected_backtest.md)
+- [AMR-P07 — N160–N194 代表性历史回测与 U 类增量](Backtests/AMR_P07_N160_N194_backtest.md)
+- [AMR-P08 — N196–N219 补查：高导子谱回归与余因子方差](Backtests/AMR_P08_N196_N219_backtest.md)
+- [AMR-P09 — U22 的同见证标量绕行及 N202–211 补查](Backtests/AMR_P09_U22_scalar_bypass.md)
+
+### 相对算子范数
+
+- [R22 非链接相对算子范数：独立复审与简化 Lean 交接](R22/R22_relative_unlinked_operator_norm_lean_handoff.md)
+- [R22｜非链接相对算子范数：独立对抗性复审材料](R22/R22_relative_unlinked_operator_norm_review.md)
+- [R22 — 冻结 RelativeUnlinkedOperatorNorm 的纸面证明](R22/goldbach_stage4_R22_unlinked_norm.md)
