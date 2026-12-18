@@ -1,0 +1,5 @@
+CRT root-count checks: 655
+Actual small rough-row checks: 32832 nonempty balance identities: 541
+Cube-count checks: 418
+c0 numerical illustration: 0.000308576862235
+PASS: finite diagnostics only; no asymptotic or cancellation verified.

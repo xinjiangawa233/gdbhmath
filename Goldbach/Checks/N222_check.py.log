@@ -1,0 +1,3 @@
+34 exact combinatorial checks + 4 rational exponent checks passed
+separator: -2*kappa/3 * exp(-gamma) * log(5/4)
+approximate coefficient at kappa=1/50000: -1.6704808410954259e-06

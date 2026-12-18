@@ -1,0 +1,4 @@
+PASS Q 8 levels 6 offdiag 1440
+PASS Q 16 levels 7 offdiag 13892
+PASS Q 32 levels 8 offdiag 121860
+PASS Q 64 levels 9 offdiag 538036

@@ -1,0 +1,3 @@
+PASS real integer local signature witness (393287, 655289) (511229, 537347)
+PASS exact CRT TV and reflection bounds: 541 cases
+PASS reflection overlap lower bound: 65 cases

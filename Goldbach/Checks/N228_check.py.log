@@ -1,0 +1,5 @@
+energy and mixed convolution: 280 passed
+real support and sign modification: 2106 passed
+interval energy identity: 100 passed
+exponent margins: 12 passed
+Total exact checks: 2498
