@@ -65,3 +65,16 @@
 
 - [四格表枚举](AMR/examples/overlap.py)
 - [联合信息墙有限验证](Checks/verify_wall_basics.py) · [本次输出](Checks/verify_wall_basics.py.log)
+
+## CAD 专题
+
+[八篇阅读顺序、原稿定位和未决问题](CAD/README.md) · 从反射扰动到真实支撑与前缀对偶。
+
+- [AMR 外部路线复审：CAD 291.4、294.12、294.20](CAD/AMR_CAD_291_294_independent_audit.md)
+- [AMR–CAD 联合约束：短约数生成刚性与反射扰动的排除准则](CAD/AMR_CAD_joint_divisor_rigidity.md)
+- [AMR–CAD：线性边际与联合信息的分离，及长模数余项的精确对偶判据](CAD/AMR_CAD_linear_joint_information_separation.md)
+- [AMR–CAD：精确局部密度匹配的算术奇偶见证](CAD/AMR_CAD_local_density_parity_witness.md)
+- [AMR–CAD：长模数中心化主项、真实双线性平方排除及文献接口](CAD/AMR_CAD_long_centering_and_typeII_admission.md)
+- [AMR–CAD：完整前缀的精确对偶与正性准入](CAD/AMR_CAD_prefix_dual_and_robust_positivity.md)
+- [AMR–CAD：长因子剩余域的真实质量与带符号模数桥](CAD/AMR_CAD_true_long_sector_mass_bridge.md)
+- [AMR–CAD：真实反射支撑的补偿障碍与有限因子层排除](CAD/AMR_CAD_true_support_compensation_barrier.md)

@@ -42,3 +42,7 @@
 - [筛后补数与奇偶](https://github.com/fchvvjchvccj-cmyk/gdbhmath/blob/main/docs/assets/ROUGH-PARITY.md) 对读 N219、N222，比较标记可见的因子信息。
 
 这些是主题关联，不代表命题等价。欢迎用 [复审模板](AMR/REVIEW.md) 指明某个遗漏条件及其影响。
+
+## CAD 专题
+
+[八篇阅读顺序、原稿定位和未决问题](CAD/README.md) · 从反射扰动到真实支撑与前缀对偶。
