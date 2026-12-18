@@ -1,0 +1,4 @@
+two-point complex centered variance, both block laws: 384 PASS
+signed congruence energy and odd convolution normalization: 1250 PASS
+two-way fourth moment order bound: 2401 PASS
+Scope: finite identities only; D0/D1', true asymptotic bounds and probability theorem not numerically certified.

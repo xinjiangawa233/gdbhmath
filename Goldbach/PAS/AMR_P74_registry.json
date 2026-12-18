@@ -1,0 +1,240 @@
+{
+  "branch": "PAS-GRH-v0.1-candidate",
+  "base": "AMR_1.0_RC_2026-12-17.zip; v3 I0/I1 separately",
+  "status": "candidate; external review and Lean pending",
+  "semantics": "Each row stands alone under its dependencies. Combined A/B/C1 branch requires full Dirichlet GRH; no I0/I1 union. N: compatible negative in stated shared report. PAIR-SEPARATING alone is not E/Y. UNKNOWN remains unknown; registry is not automatic theorem prover.",
+  "p20_status": "unchanged; not blind test",
+  "rows": [
+    {
+      "id": "A",
+      "source": "P72 A; P73 §§2–4",
+      "assumptions": "FULL_DIRICHLET_GRH",
+      "state_scope": [
+        "V3_I0",
+        "V3_I1"
+      ],
+      "scale": "H_IN_E",
+      "coordinates": "all nonprincipal mod H, all t<H",
+      "normalization": "unnormalized sum",
+      "center": "theta",
+      "radius": "H log(H)^(-A), each fixed A eventually",
+      "admission": "IN-CANDIDATE",
+      "p19": "N",
+      "guard": "same global witness; frozen thresholds; no arbitrary modulus at intermediate X",
+      "dependencies": [
+        "v3",
+        "P72",
+        "P73"
+      ],
+      "evidence": "PAPER_SELF_CANDIDATE"
+    },
+    {
+      "id": "B1",
+      "source": "P72 B1; P73 §5",
+      "assumptions": "FULL_DIRICHLET_GRH",
+      "state_scope": [
+        "V3_I0",
+        "V3_I1"
+      ],
+      "scale": "H_IN_E",
+      "coordinates": "whole character amplitude difference, l4 unaveraged",
+      "normalization": "H^-1",
+      "center": "theta",
+      "radius": "log(H)^(-A), each fixed A eventually",
+      "admission": "IN-CANDIDATE",
+      "p19": "N",
+      "guard": "fixed BV budget; main character difference only with v3 q=1 and nonunit control",
+      "dependencies": [
+        "v3",
+        "P71 D1",
+        "P72",
+        "P73"
+      ],
+      "evidence": "PAPER_SELF_CANDIDATE"
+    },
+    {
+      "id": "B2",
+      "source": "P72 B2; P73 §5",
+      "assumptions": "FULL_DIRICHLET_GRH",
+      "state_scope": [
+        "V3_I0",
+        "V3_I1"
+      ],
+      "scale": "H_IN_E",
+      "coordinates": "whole character intensity difference, l2 unaveraged",
+      "normalization": "H^-1 amplitude",
+      "center": "theta",
+      "radius": "log(H)^(-A), each fixed A eventually",
+      "admission": "IN-CANDIDATE",
+      "p19": "N",
+      "guard": "fixed BV budget; joint same pair; no independent coordinate errors",
+      "dependencies": [
+        "v3",
+        "P71 D1",
+        "P72",
+        "P73"
+      ],
+      "evidence": "PAPER_SELF_CANDIDATE"
+    },
+    {
+      "id": "C1",
+      "source": "Zeng 2612.02034v1 Thm 2.3; P74 C1",
+      "assumptions": "NO_NEW_GRH",
+      "state_scope": [
+        "V3_I0",
+        "V3_I1"
+      ],
+      "scale": "H_IN_E",
+      "coordinates": "mean over odd characters of squared amplitude",
+      "normalization": "H^-1/2 amplitude",
+      "center": "Lambda or theta",
+      "radius": "K_w S(H), frozen K_w and threshold",
+      "admission": "IN-CANDIDATE",
+      "p19": "N",
+      "guard": "v3 proof of R_plus upper; fixed real nonnegative smooth w or w=1; if combined with A/B inherit FULL_DIRICHLET_GRH",
+      "dependencies": [
+        "v3",
+        "P71 D1",
+        "P74 C1",
+        "classical PNT + Selberg upper-bound sieve"
+      ],
+      "evidence": "PAPER_SELF_CANDIDATE"
+    },
+    {
+      "id": "C3",
+      "source": "P74 C3",
+      "assumptions": "NO_NEW_GRH",
+      "state_scope": [
+        "V3_I0",
+        "V3_I1"
+      ],
+      "scale": "H_IN_E",
+      "coordinates": "mean over odd characters of squared amplitude",
+      "normalization": "H^-1/2 amplitude",
+      "center": "any common center",
+      "radius": "o(1) additive",
+      "admission": "PAIR-SEPARATING",
+      "p19": "U",
+      "guard": "w=1 or fixed positive-length reflected overlap; at least one old state excluded; no specific E or Y without extra certificate",
+      "dependencies": [
+        "v3",
+        "P71 D1",
+        "P73 §4",
+        "P74 C3"
+      ],
+      "evidence": "PAPER_SELF_CANDIDATE"
+    },
+    {
+      "id": "ZENG-3.4-pointwise",
+      "source": "Zeng 2612.02034v1 Thm 3.4",
+      "assumptions": "GRH_H",
+      "state_scope": [
+        "V3_I0",
+        "V3_I1"
+      ],
+      "scale": "H_IN_E",
+      "coordinates": "actual proxy odd pointwise amplitude bound",
+      "normalization": "H^-1/2",
+      "center": "bound (not center)",
+      "radius": "O_w(log H) absolute",
+      "admission": "UNKNOWN",
+      "p19": "U",
+      "guard": "true Lambda known estimate does not install proxy L-function",
+      "dependencies": [
+        "source Thm 3.4; proxy transport unproved"
+      ],
+      "evidence": "PAPER_SELF_CANDIDATE"
+    },
+    {
+      "id": "ZENG-3.4-IPR",
+      "source": "Zeng 2612.02034v1 Thm 3.4",
+      "assumptions": "GRH_H",
+      "state_scope": [
+        "V3_I0",
+        "V3_I1"
+      ],
+      "scale": "H_IN_E",
+      "coordinates": "normalized fourth moment M sum|P|^4/(sum|P|^2)^2",
+      "normalization": "H^-1/2 amplitude; normalized moment",
+      "center": "bound (not center)",
+      "radius": "O_w(log H) absolute",
+      "admission": "UNKNOWN",
+      "p19": "U",
+      "guard": "H^2/M factor not paid by P72; no joint compatibility/exclusion certificate",
+      "dependencies": [
+        "source Thm 3.4; proxy transport unproved"
+      ],
+      "evidence": "PAPER_SELF_CANDIDATE"
+    },
+    {
+      "id": "ZENG-4.2",
+      "source": "Zeng 2612.02034v1 Thm 4.2",
+      "assumptions": "NO_NEW_GRH",
+      "state_scope": [
+        "V3_I0",
+        "V3_I1"
+      ],
+      "scale": "H_IN_E",
+      "coordinates": "short support (H^alpha, alpha<1/2), fourth moment",
+      "normalization": "H^(-alpha/2) amplitude",
+      "center": "2",
+      "radius": "o(1)",
+      "admission": "UNKNOWN",
+      "p19": "U",
+      "guard": "true prime-power multiplicative identities; no extension to whole target or proof of proxy transfer",
+      "dependencies": [
+        "source Thm 4.2"
+      ],
+      "evidence": "PAPER_SELF_CANDIDATE"
+    },
+    {
+      "id": "ZENG-5.1",
+      "source": "Zeng 2612.02034v1 Thm 5.1",
+      "assumptions": "OTHER",
+      "state_scope": [
+        "V3_I0",
+        "V3_I1"
+      ],
+      "scale": "H_IN_E",
+      "coordinates": "joint arithmetic Gram eigenbasis and inverse spectral weights",
+      "normalization": "paper Gram normalization",
+      "center": "paper threshold",
+      "radius": "pointwise A_H C_I kappa_lambda < C_req(H)",
+      "admission": "UNKNOWN",
+      "p19": "U",
+      "guard": "algebra factorization not arithmetic joint bound; assumptions of original Gram interface must be declared",
+      "dependencies": [
+        "source Thm 5.1"
+      ],
+      "evidence": "PAPER_SELF_CANDIDATE"
+    },
+    {
+      "id": "L1",
+      "source": "P71 B1-B5",
+      "assumptions": "NO_NEW_GRH",
+      "state_scope": [
+        "V3_I0",
+        "V3_I1"
+      ],
+      "scale": "H_IN_E",
+      "coordinates": "weighted reflection absolute difference A_1",
+      "normalization": "unnormalized",
+      "center": "any common center",
+      "radius": "o(H)",
+      "admission": "PAIR-SEPARATING",
+      "p19": "U",
+      "guard": "same macro gap; weighted physical reflection, not frequency l1; no Y without positive interval",
+      "dependencies": [
+        "v3",
+        "P71"
+      ],
+      "evidence": "PAPER_SELF_CANDIDATE"
+    }
+  ],
+  "local_dependency_sha256": {
+    "AMR_1.0_RC_2026-12-17.zip": "ce972c8f2dfa99fbb653f8dda65df244af00787b540333ac92db9e871e214df8",
+    "AMR_P71_binary_odd_L1_admission.md": "fe2b3ddbf849e6408c77a8a80b34d083a0bcfb1317a50f36d6ecb5619f4886ad",
+    "AMR_P72_high_modulus_character_admission.md": "3b52138ecdbe1133f8c0af98a4135f514c1ebf7b8b21c9788831ea33edce9f44",
+    "AMR_P73_P72_adversarial_audit.md": "430f332bce952ce6b709e576f4fb755650a210bec912fb719bb7befa0f916767"
+  }
+}

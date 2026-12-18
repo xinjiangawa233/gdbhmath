@@ -1,0 +1,6 @@
+registry: 10 rows; normalization, assumption, N/E/Y/U guards PASS
+odd Parseval + actual fourth-moment scaling: 324 exact finite vectors PASS
+no-reflection-overlap guard: exact zero cross term PASS
+coarse shared radius vs finer pair-separation: 76 synthetic scalar checks PASS
+positive-margin vs unresolved interval rule PASS
+No asymptotic / GRH / true fourth moment / global model verification by code.

@@ -1,0 +1,8 @@
+transport / component bound: 7512 equal-products; 340 nontrivial tuples PASS
+forest recovery: 273 nonisolated bipartite graphs PASS
+odd character direct / integer matching 1 0 PASS
+odd character direct / integer matching 1 1 PASS
+odd character direct / integer matching 2 1 PASS
+odd character direct / integer matching 2 2 PASS
+odd character direct / integer matching 3 3 PASS
+All finite diagnostics PASS; no WRAP or asymptotic claim.
