@@ -128,3 +128,6 @@
 - [AMR-PHY-42 — Fourier restriction and transference admission](PAS/AMR_PHY42_fourier_restriction_admission.md)
 - [AMR-PHY-43 — Graph counting and finite-complexity linear-form admission](PAS/AMR_PHY43_graph_linear_forms_admission.md)
 - [AMR-PHY-44 — Dirichlet 多项式长时间均值与协方差准入](PAS/AMR_PHY44_dirichlet_mean_value_admission.md)
+
+
+[CAD 原稿选编与公式定位 · 第 291–296 轮](CAD/source/README.md)

@@ -51,3 +51,6 @@
 
 - [六次幂反射的证明链与剩余缺口](Sextic/README.md)
 - [PAS 原稿、版本依赖和复核地图](PAS/README.md)
+
+
+[CAD 原稿选编与公式定位 · 第 291–296 轮](CAD/source/README.md)
