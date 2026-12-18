@@ -156,3 +156,7 @@
 - [R22 非链接相对算子范数：独立复审与简化 Lean 交接](R22/R22_relative_unlinked_operator_norm_lean_handoff.md)
 - [R22｜非链接相对算子范数：独立对抗性复审材料](R22/R22_relative_unlinked_operator_norm_review.md)
 - [R22 — 冻结 RelativeUnlinkedOperatorNorm 的纸面证明](R22/goldbach_stage4_R22_unlinked_norm.md)
+
+## P1 备用方案
+
+[复杂方案 B 的证明、逐格复算及与 A 的差异](P1/variant-B/README.md) · 候选，未完成独立验收。

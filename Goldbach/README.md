@@ -56,3 +56,5 @@
 
 
 [CAD 原稿选编与公式定位 · 第 291–296 轮](CAD/source/README.md)
+
+[P1 方案 B 备用档案](P1/variant-B/README.md)保留更高余量的候选计算，正式引用仍以方案 A 为准。
